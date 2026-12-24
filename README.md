@@ -24,7 +24,7 @@ I design the logic and the test cases. AI writes the code (ChatGPT, Claude Code)
 - [Kolux](https://github.com/TxaisX/portfolio/blob/main/projects/kolux.md): a Windows app for running AI coding agents side by side, v0.15.4 ([installers](https://github.com/TxaisX/kolux-releases))
 - [Laya](https://github.com/TxaisX/portfolio/blob/main/projects/laya.md): a Gmail labeler built on a fine-tuned local model
 - [Vollyio](https://github.com/TxaisX/portfolio/blob/main/projects/vollyio.md): a volleyball skill-analysis app I measured, then closed as a product
-- [PC hardware refurbishing](https://github.com/TxaisX/portfolio/blob/main/hobbies/pc-hardware-refurbishing.md): a 127-model parts database, a deal tracker, and market research
+- [PC component price research](https://github.com/TxaisX/portfolio/blob/main/hobbies/pc-hardware-refurbishing.md): a 127-model used-price database, a listing tracker, and market research
 - [What the construction trades struggle with](https://github.com/TxaisX/portfolio/blob/main/research/construction-trades-on-reddit.md): 68,341 Reddit posts, ranked by volume and heat
 - [Recognition](https://github.com/TxaisX/portfolio/blob/main/accolades.md): promotions, a full-time offer, and milestones
 
